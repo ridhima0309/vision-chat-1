@@ -130,6 +130,10 @@ app.post('/chat', async (req, res) => {
 
     res.json({ reply });
 });
+// --- Start the server ---
+app.listen(port, '0.0.0.0', () => {
+    console.log(`Server is running at http://0.0.0.0:${port}`);
+});
 
 // --- Start the server ---
 app.listen(port, () => {
